@@ -328,15 +328,16 @@ After installing all the libraries and packages you want to enable the auto run 
 
 
 ```
-sudo nano /etc/rc.local
+cd ~
+sudo nano .bashrc
 ```
 
 
-add this line before **exit (0)**
+add this line of code at the end of the file
 
 
 ```
-sudo -H -u pi startx -- -nocursor
+startx -- -nocursor
 ```
 
 
