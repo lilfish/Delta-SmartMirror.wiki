@@ -24,3 +24,6 @@ document.addEventListener('keydown', function(e) {
 ```
 
 As you can see it required electron and ipc for if you want to communicate with the **main.js**. This is being used to close all windows on key "**q**". You can, with this script, also navigate left or right using the arrow keys.
+
+## Finding key codes
+On this [website](https://keycode.info/) you can easilly type in a key and the website will show which code it is.
