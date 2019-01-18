@@ -22,7 +22,7 @@ After uploading the files you can reboot the pi to check if everything works cor
 
 If the smartmirror folder is not yet made download the source from gitlab, download all the node packages and copy everything to the new made folder.
 
-* Navigtaion changes
+* Navigation changes
 
 For more information about making changes in the navigation, check the [Navigation documentation](Navigation in electron)
 
