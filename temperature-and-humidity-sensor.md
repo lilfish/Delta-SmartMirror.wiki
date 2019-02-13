@@ -16,7 +16,7 @@ The Ground (black cable) goes to the ground pin of the raspberry pi
 The Data (yellow cable) connects to pin 23 of the raspberry pi
 
 Raspberry Pi 3B+ pin layout:
-![alt text](https://i.imgur.com/ZUMdV8R.png "Raspberry Pi 3B+ pin layout")
+![alt text](https://i.imgur.com/ZUMdV8R.png=50x "Raspberry Pi 3B+ pin layout")
 
 ## Python script
 
