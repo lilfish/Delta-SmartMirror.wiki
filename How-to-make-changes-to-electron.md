@@ -36,7 +36,7 @@ To add more keybindings and see how these works, check the [Keybindings in elect
 
 * Temperature sensor
 
-To check how the temperature sensor script works, check the ...REBECCA DOCUMENTATIE...
+To check how the temperature sensor script works, check the [Temperature and humidity sensor documentation](Temperature and humidity sensor)
 
 * Speech recognition
 
