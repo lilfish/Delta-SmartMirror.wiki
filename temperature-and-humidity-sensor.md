@@ -15,8 +15,8 @@ The 5V (red cable) goes to the 5 volt pin of the raspberry pi
 The Ground (black cable) goes to the ground pin of the raspberry pi
 The Data (yellow cable) connects to pin 23 of the raspberry pi
 
-Raspberry Pi 3B+ pin layout:
-![alt text](https://i.imgur.com/ZUMdV8R.png=50x "Raspberry Pi 3B+ pin layout")
+Raspberry Pi 3B+ pin layout can be found [Here](https://i.imgur.com/ZUMdV8R.png)
+
 
 ## Python script
 
