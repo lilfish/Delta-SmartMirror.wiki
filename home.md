@@ -10,3 +10,7 @@ After that we thought of the following things:
 *  You can check all your calendar notifications
 
 In addition, we also realised that not every user should read the same news, or travel to the same location. Hence, we also want to implement facial recognition.
+
+# Making changes and documentation
+
+To check out how to make changes on the raspberry pi or to make changes in electron itself, check this [documentation](How to make changes to electron)
