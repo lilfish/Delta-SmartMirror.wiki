@@ -40,4 +40,8 @@ To check how the temperature sensor script works, check the [Temperature and hum
 
 * Speech recognition
 
-For more information on the speech recognition, check the ...DAVEY DOCUMENTATIE...
+For more information on the speech recognition, check the [Speech recognition documentation](speech recognition) and the [Speech installation guide](speech installation guide)
+
+* Express
+
+For more information on the express api calls, check the [Express documentation](Express)
